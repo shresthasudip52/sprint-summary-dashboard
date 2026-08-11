@@ -12,8 +12,6 @@ It follows the shape of a native Jira dashboard (Current Sprint Details, Sprint 
 
 I originally published a **Sprint Report Generator** skill (a point-in-time Word doc for sprint close-out). Several people who tried it asked for the same thing but as a dashboard they could glance at *mid-sprint*, not a document they read once at the end. This skill is the answer to that — a re-runnable, visual status page instead of a report.
 
-Thanks to **Joy Joshi**, who pushed for this to get built and shared some of the sprint dashboards he tracks regularly as a reference for what a genuinely useful mid-sprint view looks like.
-
 ## What it produces
 
 A single `.html` file — no server, no build step, nothing to install to view it — containing:
